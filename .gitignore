@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment variables & credentials
+.env
+.env.*
+!.env.example
+*.key.json
+*.pem
+credentials.json
+
+# Bun
+*.lockb
+
+# Turbo
+.turbo/
+
+# Build output
+dist/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PILOT
+progress.txt
+afk-loop.sh

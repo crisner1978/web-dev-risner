@@ -1,0 +1,46 @@
+{
+  "name": "ai-experiments-chris",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "eval:dev": "evalite watch",
+    "eval": "evalite run",
+    "lint": "tsc && biome check ."
+  },
+  "prettier": {
+    "tabWidth": 2,
+    "endOfLine": "auto",
+    "trailingComma": "none",
+    "printWidth": 120,
+    "singleQuote": true,
+    "semi": false
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^1.1.6",
+    "@ai-sdk/fireworks": "^0.1.8",
+    "@ai-sdk/google": "^1.1.9",
+    "@ai-sdk/google-vertex": "^2.1.9",
+    "@ai-sdk/openai": "^1.1.9",
+    "@ai-sdk/openai-compatible": "^0.1.6",
+    "@clickhouse/client-web": "^1.10.1",
+    "@evyweb/ioctopus": "^1.2.0",
+    "ai": "^4.1.17",
+    "dotenv": "^16.4.7",
+    "itty-router": "^5.0.18",
+    "unstorage": "^1.14.4",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@anatine/zod-mock": "^3.13.5",
+    "@faker-js/faker": "^9.4.0",
+    "@types/bun": "^1.1.16",
+    "@types/node": "^20.11.0",
+    "autoevals": "^0.0.119",
+    "evalite": "^0.8.3",
+    "typescript": "^5.3.3",
+    "@biomejs/biome": "^2.0.0",
+    "vitest": "^3.0.5"
+  }
+}
